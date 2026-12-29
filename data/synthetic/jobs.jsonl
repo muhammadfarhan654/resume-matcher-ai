@@ -1,0 +1,60 @@
+{"created_at": "2026-03-24T22:25:25Z", "job_id": "J001", "preferred_skills": ["Communication "], "required_skills": ["PowerBI", "Excel"], "title": "Intern BI Developer"}
+{"created_at": "2026-01-08T09:22:21Z", "job_id": "J002", "preferred_skills": ["docker", "TS", "aws"], "required_skills": ["javascript", "SQL"], "title": "Senior Backend Engineer (Node)"}
+{"created_at": "2026-02-26T15:16:31Z", "job_id": "J003", "preferred_skills": ["pandas", "Communication"], "required_skills": ["SQL", "Python3", "Excel"], "title": "Associate Data Analyst"}
+{"created_at": "2025-12-30T00:42:07Z", "job_id": "J004", "preferred_skills": ["pandas ", "SKLearn", "PyTorch"], "required_skills": ["sql", "machine learning", "Python3"], "title": "Intern Data Scientist"}
+{"created_at": "2025-12-08T07:57:41Z", "job_id": "J005", "preferred_skills": ["k8s"], "required_skills": ["git", "Amazon Web Services"], "title": "Senior DevOps Associate"}
+{"created_at": "2026-02-12T03:09:48Z", "job_id": "J006", "preferred_skills": ["Vue.js"], "required_skills": ["JS", "React", "git"], "title": "Junior Frontend Developer"}
+{"created_at": "2026-01-26T01:07:23Z", "job_id": "J007", "preferred_skills": ["Mongo"], "required_skills": ["React.js", "Node JS", "JavaScript"], "title": "Associate Full Stack Developer"}
+{"created_at": "2025-12-10T16:14:07Z", "job_id": "J008", "preferred_skills": ["FastAPI"], "required_skills": ["Sql ", "GitHub"], "title": "Junior Python Developer"}
+{"created_at": "2025-12-30T22:18:33Z", "job_id": "J009", "preferred_skills": ["Git/GitHub", "Torch", "SKLearn"], "required_skills": ["Pandas", "machine learning", "Python3"], "title": "Machine Learning Intern"}
+{"created_at": "2026-02-26T00:58:40Z", "job_id": "J010", "preferred_skills": ["Docker", "aws"], "required_skills": ["GitHub", "Sql "], "title": "Associate Software Engineer (Java)"}
+{"created_at": "2025-12-12T06:24:44Z", "job_id": "J011", "preferred_skills": ["py", "Communication "], "required_skills": ["SQL", "excel"], "title": "Associate BI Developer"}
+{"created_at": "2026-01-18T15:07:07Z", "job_id": "J012", "preferred_skills": ["Docker"], "required_skills": ["JavaScript", "node"], "title": "Senior Backend Engineer (Node)"}
+{"created_at": "2026-02-01T15:06:33Z", "job_id": "J013", "preferred_skills": ["pandas", "Power BI", "Communication "], "required_skills": ["sql", "MS Excel", "python "], "title": "Senior Data Analyst"}
+{"created_at": "2026-02-19T02:02:44Z", "job_id": "J014", "preferred_skills": ["sklearn", "tensorflow"], "required_skills": ["python ", "sql", "Machine Learning"], "title": "Mid-level Data Scientist"}
+{"created_at": "2026-02-15T17:15:02Z", "job_id": "J015", "preferred_skills": ["k8s"], "required_skills": ["aws", "Git"], "title": "Junior DevOps Associate"}
+{"created_at": "2026-01-16T22:07:42Z", "job_id": "J016", "preferred_skills": ["vuejs", "TS"], "required_skills": ["JavaScript", "React.js", "git"], "title": "Intern Frontend Developer"}
+{"created_at": "2025-12-05T14:47:19Z", "job_id": "J017", "preferred_skills": ["typescript", "Docker ", "MongoDB"], "required_skills": ["JavaScript", "react ", "Node.js"], "title": "Mid-level Full Stack Developer"}
+{"created_at": "2026-01-03T15:48:51Z", "job_id": "J018", "preferred_skills": ["Postgres", "django", "Fast API"], "required_skills": ["py", "SQL"], "title": "Junior Python Developer"}
+{"created_at": "2025-12-13T16:26:09Z", "job_id": "J019", "preferred_skills": ["Git"], "required_skills": ["pandas ", "ML", "python "], "title": "Machine Learning Intern"}
+{"created_at": "2026-03-21T08:09:01Z", "job_id": "J020", "preferred_skills": ["c plus plus", "Docker "], "required_skills": ["GitHub", "SQL", "Java"], "title": "Mid-level Software Engineer (Java)"}
+{"created_at": "2026-02-01T19:24:13Z", "job_id": "J021", "preferred_skills": ["Communication "], "required_skills": ["sql", "Power BI", "excel"], "title": "Intern BI Developer"}
+{"created_at": "2025-12-27T23:12:25Z", "job_id": "J022", "preferred_skills": ["TypeScript", "Docker "], "required_skills": ["SQL", "Java Script", "node"], "title": "Associate Backend Engineer (Node)"}
+{"created_at": "2025-12-17T01:17:02Z", "job_id": "J023", "preferred_skills": ["Communication ", "powerbi"], "required_skills": ["sql", "py", "Excel"], "title": "Intern Data Analyst"}
+{"created_at": "2026-02-15T02:23:25Z", "job_id": "J024", "preferred_skills": ["Scikit Learn"], "required_skills": ["sql", "machine learning"], "title": "Senior Data Scientist"}
+{"created_at": "2026-01-25T14:10:53Z", "job_id": "J025", "preferred_skills": ["K8S", "Python"], "required_skills": ["Docker", "git"], "title": "Junior DevOps Associate"}
+{"created_at": "2026-03-29T16:17:25Z", "job_id": "J026", "preferred_skills": ["typescript", "figma", "vuejs"], "required_skills": ["JS", "React"], "title": "Associate Frontend Developer"}
+{"created_at": "2026-01-08T15:02:05Z", "job_id": "J027", "preferred_skills": ["Docker "], "required_skills": ["Java Script", "React.js"], "title": "Junior Full Stack Developer"}
+{"created_at": "2026-03-13T13:43:45Z", "job_id": "J028", "preferred_skills": ["Django"], "required_skills": ["PYTHON", "Sql "], "title": "Junior Python Developer"}
+{"created_at": "2026-01-24T05:05:54Z", "job_id": "J029", "preferred_skills": ["GitHub", "SKLearn", "pytorch"], "required_skills": ["pandas ", "Python"], "title": "Machine Learning Intern"}
+{"created_at": "2026-02-04T23:50:31Z", "job_id": "J030", "preferred_skills": ["Docker", "cpp", "AWS"], "required_skills": ["sql", "Git/GitHub", "java"], "title": "Intern Software Engineer (Java)"}
+{"created_at": "2025-12-14T04:52:29Z", "job_id": "J031", "preferred_skills": ["PYTHON", "communication skills"], "required_skills": ["Excel", "SQL"], "title": "Intern BI Developer"}
+{"created_at": "2026-03-03T23:01:35Z", "job_id": "J032", "preferred_skills": ["TypeScript"], "required_skills": ["JS", "SQL"], "title": "Intern Backend Engineer (Node)"}
+{"created_at": "2026-02-26T16:38:11Z", "job_id": "J033", "preferred_skills": ["Communication "], "required_skills": ["Sql ", "MS Excel", "Python"], "title": "Junior Data Analyst"}
+{"created_at": "2025-12-26T18:21:35Z", "job_id": "J034", "preferred_skills": ["Pandas"], "required_skills": ["PYTHON", "Sql "], "title": "Senior Data Scientist"}
+{"created_at": "2026-01-28T06:24:42Z", "job_id": "J035", "preferred_skills": ["Kubernetes"], "required_skills": ["Docker ", "Git", "aws"], "title": "Intern DevOps Associate"}
+{"created_at": "2025-12-07T01:02:19Z", "job_id": "J036", "preferred_skills": ["Figma", "typescript", "vuejs"], "required_skills": ["Java Script", "react ", "Git/GitHub"], "title": "Mid-level Frontend Developer"}
+{"created_at": "2026-02-09T00:14:35Z", "job_id": "J037", "preferred_skills": ["postgres"], "required_skills": ["Node.js", "javascript", "React.js"], "title": "Mid-level Full Stack Developer"}
+{"created_at": "2026-02-09T11:12:22Z", "job_id": "J038", "preferred_skills": ["django", "Fast API"], "required_skills": ["SQL", "git", "PYTHON"], "title": "Junior Python Developer"}
+{"created_at": "2025-12-13T03:07:10Z", "job_id": "J039", "preferred_skills": ["Numpy", "Torch", "git"], "required_skills": ["Python", "machine learning"], "title": "Machine Learning Intern"}
+{"created_at": "2026-02-06T07:44:50Z", "job_id": "J040", "preferred_skills": ["Docker"], "required_skills": ["Sql ", "git"], "title": "Junior Software Engineer (Java)"}
+{"created_at": "2026-03-08T07:12:16Z", "job_id": "J041", "preferred_skills": ["communication skills", "Python"], "required_skills": ["MS Excel", "Power BI", "SQL"], "title": "Junior BI Developer"}
+{"created_at": "2026-02-04T08:58:20Z", "job_id": "J042", "preferred_skills": ["Amazon Web Services", "TS"], "required_skills": ["SQL", "NodeJS"], "title": "Junior Backend Engineer (Node)"}
+{"created_at": "2025-12-07T19:53:31Z", "job_id": "J043", "preferred_skills": ["PowerBI"], "required_skills": ["Excel", "SQL"], "title": "Mid-level Data Analyst"}
+{"created_at": "2026-01-21T21:00:11Z", "job_id": "J044", "preferred_skills": ["PyTorch", "Scikit Learn", "Pandas", "TensorFlow"], "required_skills": ["Python", "Machine Learning"], "title": "Senior Data Scientist"}
+{"created_at": "2025-12-28T15:36:04Z", "job_id": "J045", "preferred_skills": ["Kubernetes"], "required_skills": ["AWS", "docker", "Git"], "title": "Junior DevOps Associate"}
+{"created_at": "2026-03-14T07:39:23Z", "job_id": "J046", "preferred_skills": ["vuejs", "TypeScript"], "required_skills": ["ReactJS", "JS"], "title": "Mid-level Frontend Developer"}
+{"created_at": "2026-01-18T11:41:02Z", "job_id": "J047", "preferred_skills": ["Mongo", "PSQL"], "required_skills": ["NodeJS", "Java Script", "ReactJS"], "title": "Senior Full Stack Developer"}
+{"created_at": "2026-03-25T10:01:13Z", "job_id": "J048", "preferred_skills": ["Docker", "Fast API"], "required_skills": ["SQL", "GitHub"], "title": "Junior Python Developer"}
+{"created_at": "2026-02-12T14:24:04Z", "job_id": "J049", "preferred_skills": ["SKLearn", "git", "pytorch", "Numpy"], "required_skills": ["pandas", "py"], "title": "Machine Learning Intern"}
+{"created_at": "2026-01-16T12:18:40Z", "job_id": "J050", "preferred_skills": ["C++", "Amazon Web Services"], "required_skills": ["Git", "SQL", "Java"], "title": "Senior Software Engineer (Java)"}
+{"created_at": "2025-12-18T07:35:58Z", "job_id": "J051", "preferred_skills": ["Python", "Communication"], "required_skills": ["PowerBI", "excel"], "title": "Mid-level BI Developer"}
+{"created_at": "2026-03-02T18:56:43Z", "job_id": "J052", "preferred_skills": ["Amazon Web Services"], "required_skills": ["Sql ", "JS", "Node JS"], "title": "Associate Backend Engineer (Node)"}
+{"created_at": "2025-12-16T17:39:56Z", "job_id": "J053", "preferred_skills": ["PowerBI", "pandas "], "required_skills": ["Excel", "Python3", "SQL"], "title": "Mid-level Data Analyst"}
+{"created_at": "2026-02-04T19:25:27Z", "job_id": "J054", "preferred_skills": ["PyTorch", "TF", "sklearn"], "required_skills": ["Machine Learning", "PYTHON"], "title": "Associate Data Scientist"}
+{"created_at": "2026-02-07T07:25:25Z", "job_id": "J055", "preferred_skills": ["k8s"], "required_skills": ["GitHub", "AWS", "docker"], "title": "Junior DevOps Associate"}
+{"created_at": "2026-03-25T23:38:06Z", "job_id": "J056", "preferred_skills": ["figma", "TypeScript", "vuejs"], "required_skills": ["git", "javascript", "React.js"], "title": "Mid-level Frontend Developer"}
+{"created_at": "2026-02-25T04:24:02Z", "job_id": "J057", "preferred_skills": ["Docker"], "required_skills": ["NodeJS", "react ", "Java Script"], "title": "Senior Full Stack Developer"}
+{"created_at": "2026-02-05T23:41:11Z", "job_id": "J058", "preferred_skills": ["Docker ", "postgres"], "required_skills": ["Git", "Python3"], "title": "Junior Python Developer"}
+{"created_at": "2026-02-15T20:29:47Z", "job_id": "J059", "preferred_skills": ["SKLearn", "numpy", "git"], "required_skills": ["Machine Learning", "Pandas", "PYTHON"], "title": "Machine Learning Intern"}
+{"created_at": "2026-03-19T08:43:56Z", "job_id": "J060", "preferred_skills": ["C++", "AWS"], "required_skills": ["JAVA", "sql", "Git"], "title": "Intern Software Engineer (Java)"}
