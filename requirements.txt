@@ -1,0 +1,6 @@
+# Pinned for reproducibility. Week 1 data generation uses only the standard library;
+# fastapi / pydantic / scikit-learn are used from Week 2-3 onward.
+fastapi==0.115.6
+pydantic==2.10.4
+scikit-learn==1.6.0
+pytest==8.3.4
